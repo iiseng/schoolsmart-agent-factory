@@ -1,0 +1,14 @@
+{
+  "touchpoint": "demo-reminder",
+  "expected": {
+    "version": "demo-v1",
+    "send_at": "2027-02-12T17:45:00+03:00",
+    "url": "https://example.com/room?utm_source=email&utm_campaign=video-reminder"
+  },
+  "actual": {
+    "assembly": "demo-preview",
+    "version": "demo-v1",
+    "send_at": "2027-02-12T17:45:00+03:00",
+    "url": "https://example.com/room?utm_source=email&utm_campaign=old-reminder"
+  }
+}

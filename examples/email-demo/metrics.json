@@ -1,0 +1,17 @@
+{
+  "journal": "mail",
+  "headers": ["Касание", "Регистрации"],
+  "rows": [
+    {"key": "demo-reminder", "row": 2, "cells": {"Регистрации": 2}}
+  ],
+  "facts": [
+    {
+      "key": "demo-reminder",
+      "kind": "mail",
+      "product": "Учебный вебинар",
+      "transport": "Email",
+      "source": "Вымышленный контрольный срез",
+      "metrics": {"Регистрации": 3}
+    }
+  ]
+}
