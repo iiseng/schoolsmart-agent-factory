@@ -1,0 +1,6 @@
+[mcp_servers.vk_wall]
+command = "python3"
+args = ["-IB", "tools/vk-wall/vk_local.py"]
+enabled_tools = ["vk_status", "vk_read_wall", "vk_read_comments"]
+startup_timeout_sec = 15
+tool_timeout_sec = 90
